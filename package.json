@@ -1,0 +1,38 @@
+{
+  "name": "@local/job-cv-match",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH tool that searches Vietnamese IT job postings and ranks them against a CV with an explainable fit score.",
+  "license": "MIT",
+  "author": "nguyenducviet22",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyenducviet22/job-cv-match.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "docs",
+    "tests",
+    "acceptance.json",
+    "locale",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

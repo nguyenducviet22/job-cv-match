@@ -1,0 +1,3 @@
+- insert:
+    - id: job-cv-match
+      name: '@local/job-cv-match'

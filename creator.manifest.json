@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "job-cv-match",
+  "kind": "plugin",
+  "templateKind": "host",
+  "template": {
+    "source": "@local/dsh-harness-creator",
+    "version": "0.2.0"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "1e9d47a18e0a6e67583b9f59f87160867836b6715decc526cffb3771d27e4f9d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "72308c74bc03fa73ff6e3081186cde51eb17d231405374b7a2ecf9118e1bb5c8"
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "00bd39868b0a00f14f89a414d6656be9458b8c0956736936e949124cdfeb149e"
+    },
+    {
+      "path": "cordis.patch.yml",
+      "sha256": "c48850ab16951d544a9c9eaaa0f35fd0c0c5be8a1f66107886ba9b4056b52d67"
+    },
+    {
+      "path": "docs/CONTRACT.md",
+      "sha256": "56f56b39af8b209daaea021ecc45adcd18cd30fe123418c0a8f130a74f9eec47"
+    },
+    {
+      "path": "docs/DETAIL.md",
+      "sha256": "11b14925a46c4f89b608539fd6ab4dee6abf14947c8c3f6c60c4881ebeea33bd"
+    },
+    {
+      "path": "docs/evidence.md",
+      "sha256": "703485145f8bad6a0fcf74b837472d0898765d528fdfe550a678763771dde583"
+    },
+    {
+      "path": "docs/manual-test.md",
+      "sha256": "33d785247be372b2387aa21cc8d616b9b2d6d64f4fa5ce96d77d37167bb3f59e"
+    },
+    {
+      "path": "docs/permissions.md",
+      "sha256": "3e1b01f389351f3ace97edc687d960c3da613fd7f7b7c6af3f8d4c6401e528da"
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "d0d78d5f0484ec7e313eee3bbca6d9f8fe77334dfcb835b2b02068148adfbd4d"
+    },
+    {
+      "path": "index.js",
+      "sha256": "b5c22bc1a118d34488e4ed278c87dc4bd83c94eadf89830af760a403e34c0263"
+    },
+    {
+      "path": "locale/en.json",
+      "sha256": "c0460155903a77649773efe02a19eccad3285c423a589a6f0c4673bd93bb0dca"
+    },
+    {
+      "path": "locale/vi.json",
+      "sha256": "c766c5480f4b369adfba6160522f97d23abf55942b8c4ab277c3738360a91633"
+    },
+    {
+      "path": "package.json",
+      "sha256": "a1cc645c0d4441ca14e4b171c899f3e071518f1eae3b33ad008797e0ccf4b0c8"
+    },
+    {
+      "path": "src/cv-profile.js",
+      "sha256": "c923686483e83e341e54adb57c7214afb246f050ed48701885e8debdbba06cb4"
+    },
+    {
+      "path": "src/job-posting.js",
+      "sha256": "d254a6339abeda6034dc43401a7f3e5d65959c11f4a70cef0920c99461cf8293"
+    },
+    {
+      "path": "src/match-score.js",
+      "sha256": "feec16177809e7ab459e6a59823be0f734ecd68d245826fb5df090f154827c31"
+    },
+    {
+      "path": "src/pipeline.js",
+      "sha256": "0c708aa437e916690ad06d7a3b492414b4c95b3288434c9f5e4a3227031e1d04"
+    },
+    {
+      "path": "src/query-plan.js",
+      "sha256": "604149aa52bcb73fc37e26f24be9b929d0d38a98b98a4bae95f073262b1d1723"
+    },
+    {
+      "path": "src/skills-vocabulary.js",
+      "sha256": "12e4ae1496e4b0808fa9948768aa1f2ba400c381a432a752015abb0879cc9529"
+    },
+    {
+      "path": "src/text.js",
+      "sha256": "bbbbe1ea8e3ef6495899982f24f366bdb66c7e433b5b964c818dcb2a1a56f92d"
+    },
+    {
+      "path": "src/tool.js",
+      "sha256": "0e24833d1d9014d20ee5a4f430b68c9d6b4c6023cc5496c48d2925a588c03be7"
+    },
+    {
+      "path": "tests/fixtures/cv-backend.md",
+      "sha256": "8ac410ce635e6dcf3082872594c0586c0d2eb84e7cac22cd983708c83b86ea62"
+    },
+    {
+      "path": "tests/fixtures/job-strong.html",
+      "sha256": "08d1f536e3b3b6d56757be5ed9ce964ae3ec75925a0807f57e4bbf49170c8e16"
+    },
+    {
+      "path": "tests/fixtures/job-weak.html",
+      "sha256": "fcd93dde1dca37d36bbc21c5d749f5a620e971c1109e9a8caba8744ba807feb3"
+    },
+    {
+      "path": "tests/job-posting.test.mjs",
+      "sha256": "c5e1fa7105ade1bc6d7c569529a57bc41dfdd5fedc95bc64ff7efe51d471bb74"
+    },
+    {
+      "path": "tests/pipeline.test.mjs",
+      "sha256": "90d238e30e6fb962a785808d1b904d6e162cdbc262ad5cfd4625bce05e78a19b"
+    },
+    {
+      "path": "tests/profile-score.test.mjs",
+      "sha256": "2cd353f38e48dbaf1c12f8916b7ee99eed2bccb4142e7627ec2748013e1f5c10"
+    },
+    {
+      "path": "tests/text.test.mjs",
+      "sha256": "1966d343ff7ed97ce984ada82587b1a037164d4b3f0e57e21b1fb9555b489cf4"
+    },
+    {
+      "path": "tests/tool.test.mjs",
+      "sha256": "e6987f223bf6ffd21c567139f860dc8917cef26363a771f8e6bf1d8978ff7384"
+    }
+  ],
+  "dependencies": [],
+  "installation": null
+}

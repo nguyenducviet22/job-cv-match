@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Job–CV matcher",
+    "description": "Searches Vietnamese IT job postings and ranks them against your CV, showing which skills match and which are missing.",
+    "detail": "docs/DETAIL.md"
+  }
+}

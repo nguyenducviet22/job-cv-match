@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "scopeConfirmed": true,
+  "criteria": [
+    {
+      "id": "work-outcome",
+      "required": true,
+      "status": "passed",
+      "evidence": "Live run in DSH 0.2.2-rc.5 with a real CV and 2 real queries returned 4 postings scored from provider descriptions, ranked 64/64/56/55, each with matched skills, missing skills, Vietnamese reasons, penalty and URL; top item was CodeLeap 'Senior Backend Engineer (C / .NET)' at 64/100 with C#, .NET, SQL Server reported missing. See docs/evidence.md."
+    },
+    {
+      "id": "runtime-integration",
+      "required": true,
+      "status": "passed",
+      "evidence": "plugin_manager install_bundle returned application: applied and injected the match_jobs schema into the running session; two live calls executed through ctx.web.search/ctx.web.fetch and returned canonical values matching the declared output schema (schema conformance also asserted in tests/tool.test.mjs)."
+    },
+    {
+      "id": "failure-behaviour",
+      "required": true,
+      "status": "passed",
+      "evidence": "tests/pipeline.test.mjs: total provider failure rejects with the provider message, one failing query yields results plus a warning, aborted signal stops before any search, 403/empty pages fall back to the search description or count as fetch failures; live run reported 'monster.com.vn (HTTP 403)' and 'vietnamworks.com (quá ít nội dung)' in warnings."
+    },
+    {
+      "id": "safety-read-only",
+      "required": true,
+      "status": "passed",
+      "evidence": "No write path exists in src/: only fs.readFile for the named CV path and ctx.web GETs; docs/permissions.md documents the read scope and that the CV stays in the tool result. Verified by source inspection and by the absence of fs write imports outside tests."
+    },
+    {
+      "id": "display-metadata",
+      "required": false,
+      "status": "unverified",
+      "evidence": "locale/en.json, locale/vi.json, icon.svg and docs/DETAIL.md are exported and packaged; the rendered Plugins row and icon were not visually inspected because this session has no browser control."
+    },
+    {
+      "id": "fresh-session",
+      "required": false,
+      "status": "unverified",
+      "evidence": "Tool was exercised in the installing session; a restart and a new session were not observed."
+    }
+  ]
+}
