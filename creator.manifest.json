@@ -14,7 +14,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "72308c74bc03fa73ff6e3081186cde51eb17d231405374b7a2ecf9118e1bb5c8"
+      "sha256": "fe823d6181b4735bc5e67c4e7c69f4b1b97568841b98b6a32f2e618782f4b68b"
     },
     {
       "path": "acceptance.json",
@@ -34,7 +34,7 @@
     },
     {
       "path": "docs/evidence.md",
-      "sha256": "703485145f8bad6a0fcf74b837472d0898765d528fdfe550a678763771dde583"
+      "sha256": "ff86ea0eb67ff49458df2f88c001a543776b320f7c4672b4eaddf1c52f12afaa"
     },
     {
       "path": "docs/manual-test.md",

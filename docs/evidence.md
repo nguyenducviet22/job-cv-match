@@ -2,6 +2,11 @@
 
 Run date: 2026-12-02. Harness: `@deepseek-ai/dsh` `0.2.2-rc.5`, Desktop profile.
 
+Published source: https://github.com/nguyenducviet22/job-cv-match (public, MIT).
+The commit that carried the verified sources is the repository's first commit; the
+GitHub tree and the local package were checked to contain the same 32 tracked
+files.
+
 ## Automated
 
 ```sh

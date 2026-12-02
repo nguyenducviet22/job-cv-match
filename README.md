@@ -90,3 +90,19 @@ src/query-plan.js     Vietnamese job-market query planning
 src/pipeline.js       search → fetch → parse → score orchestration
 src/tool.js           tool contract, validation and rendering
 ```
+
+## Repository and license
+
+Source: https://github.com/nguyenducviet22/job-cv-match — MIT license, see
+[LICENSE](LICENSE). The package name stays `@local/job-cv-match` because it is
+installed as a local bundle, not published to npm.
+
+To install from GitHub on another machine:
+
+```sh
+git clone https://github.com/nguyenducviet22/job-cv-match.git
+```
+
+then add the cloned directory in DSH (**Plugins** → **Add plugin**) or install it
+as a bundle by absolute path. The profile needs a working web search provider.
+
